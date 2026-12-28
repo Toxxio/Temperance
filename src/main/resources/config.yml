@@ -1,0 +1,20 @@
+# Temperance. Run /temperance reload after editing.
+weapon:
+  damage: 9            # total attack damage (a netherite sword is 8)
+  attack-speed: 1.6    # same as a sword
+passive:
+  enabled: true
+  radius: 12           # better armed players this close get weighed down
+  release-radius: 16   # they get their armor back past this distance
+  cap-damage: true     # their hits are never stronger than Temperance's
+judgement:
+  range: 24
+  cooldown-seconds: 45
+  sentence-seconds: 30
+  guilt-memory-seconds: 600   # how long an attack stays on record
+  size: 2.8                   # size of the giant balance
+  excluded-effects: []        # for example [levitation]
+  extra-effects: [glowing]
+  judge-mobs: false           # true lets you test the ability alone on mobs
+aura:
+  enabled: true

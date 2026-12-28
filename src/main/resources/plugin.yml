@@ -1,0 +1,13 @@
+name: Temperance
+version: '1.0.0'
+main: me.temperance.TemperancePlugin
+api-version: '26.3'
+description: The Balance of Temperance
+commands:
+  temperance:
+    description: Summon Temperance (admins only)
+    usage: /temperance [player | reload]
+permissions:
+  temperance.admin:
+    description: Summon Temperance and reload its config
+    default: op
